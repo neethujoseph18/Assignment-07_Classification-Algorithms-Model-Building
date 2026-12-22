@@ -116,6 +116,3 @@ The dataset is loaded directly from the Scikit-learn library. No external datase
 ## Author
 
 **Neethu Joseph**
-
-
-Entri | Batch DS14
